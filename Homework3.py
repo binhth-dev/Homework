@@ -180,5 +180,42 @@ elif k == "16":
         n //= 10
     print(f"{dau_vao} có {a} số chẵn và {b} số lẻ")
 
+elif k == "17":
+    n = int(input())
+    sum = 0
+    while n > 0:
+        sum += n % 10
+        n //= 10
+    print(sum)
+elif k == "18":
+    n = int(input())
+    sum = 0
+    while n > 0:
+        sum += n % 10
+        n //= 10
+    if sum % 3 == 0:
+        print(f"{n} là số dạng 3^k")
+    else:
+        print(f"{n} không là số dạng 3^k")
+elif k == "19":
+    A = int(input())
+    a, b,c = 1,1,1
+    while c < A:
+        c = a + b
+        a = b
+        b = c
+    print(a)
+elif k == "20":
+    n = int(input())
+    count = 0
+    for i in range(2, n+ 1):
+        for j in range(2,int(i**0.5) + 1):
+            if i % j == 0:
+                break
+        else:
+            count += 1
+    print(count)
+
+
 else:
     print("Chưa có bài này")
