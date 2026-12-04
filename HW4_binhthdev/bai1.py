@@ -18,3 +18,4 @@ assert checkout([(50, 2)]) == 130
 assert checkout([(100, 2)]) == 220
 assert checkout([(80, 2), (170, 1)]) == 314
 assert checkout([(250, 2)]) == 450
+print(checkout([]))
